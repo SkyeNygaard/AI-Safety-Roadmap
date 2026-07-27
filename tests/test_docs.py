@@ -6,13 +6,15 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 MARKDOWN_LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
+IGNORED_DIRECTORIES = {"node_modules", "dist", "build"}
 
 
 def test_relative_markdown_links_resolve() -> None:
     missing: list[str] = []
 
     for markdown_path in ROOT.rglob("*.md"):
-        if any(part.startswith(".") for part in markdown_path.relative_to(ROOT).parts):
+        relative_parts = markdown_path.relative_to(ROOT).parts
+        if any(part.startswith(".") or part in IGNORED_DIRECTORIES for part in relative_parts):
             continue
 
         text = markdown_path.read_text(encoding="utf-8")

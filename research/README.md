@@ -10,6 +10,23 @@ equally important, novel, or feasible. The purpose is to make the assumptions, e
 actions explicit enough that another person or AI can continue the work without reconstructing the
 whole literature search.
 
+## Coverage boundary
+
+This is a curated, decision-oriented map of laptop-feasible **technical** AI-safety research, not a
+systematic review or a map of all AI safety. It is strongest on agent control, monitoring, evaluator
+integrity, prompt injection, automated auditing, and safety-case methods.
+
+It intentionally undercovers frontier misuse and capability evaluations (including cyber, biology,
+autonomy, and manipulation), broad mechanistic interpretability, training-time alignment, the full
+scheming and deceptive-alignment literature, multi-agent systems, human and organizational factors,
+governance, standards, AI welfare, privacy, fairness, and wider societal impacts. Some of these
+omissions are promising areas for a future volume; they are not evidence that the areas are
+unimportant.
+
+The source library mixes preprints, lab reports, community discussions, software, and mutable
+funding pages. Evidence types are labeled. Verify funding status, repository access, and very recent
+claims at their primary sources before acting.
+
 ## How to use this guide
 
 1. Read the landscape page for a cluster before choosing an experiment.

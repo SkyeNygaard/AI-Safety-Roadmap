@@ -25,9 +25,28 @@ harder to detect.
 - Six research-landscape guides, handoff-ready experiment cards, and future-direction forecasts.
 - Twenty-one downloaded papers under `resources/papers/` (kept out of Git; reproducible via the
   catalog and checksums).
+- A static interactive research atlas generated from the Markdown corpus and ready for GitHub Pages.
 
 The included JSONL data are **synthetic plumbing tests, not research evidence**. Do not quote their
 scores as findings.
+
+## Interactive research atlas
+
+The website in [`site/`](site/) presents the literature map, experiments, funding routes, forecasts,
+and source library as a clean searchable interface. The site contains no second copy of the
+research: its build script reads the canonical Markdown files and generates an ignored JSON view.
+
+Run it locally:
+
+```bash
+cd site
+npm install
+npm run dev
+```
+
+The GitHub Actions workflow at [`.github/workflows/pages.yml`](.github/workflows/pages.yml) builds
+and deploys `site/dist`. After pushing to GitHub, select **Settings → Pages → Source → GitHub
+Actions** once. Future pushes to `main` will publish automatically.
 
 ## Setup
 
