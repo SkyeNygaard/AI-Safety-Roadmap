@@ -1,0 +1,231 @@
+{
+  "retrieved_context_date": "2026-07-27",
+  "papers": [
+    {
+      "id": "denison-2024-reward-tampering",
+      "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+      "landing_url": "https://arxiv.org/abs/2406.10162",
+      "download_url": "https://arxiv.org/pdf/2406.10162",
+      "filename": "2406.10162-sycophancy-to-subterfuge.pdf",
+      "priority": "core",
+      "why": "Foundational empirical progression from specification gaming to reward tampering."
+    },
+    {
+      "id": "benton-2024-sabotage-evals",
+      "title": "Sabotage Evaluations for Frontier Models",
+      "landing_url": "https://arxiv.org/abs/2410.21514",
+      "download_url": "https://arxiv.org/pdf/2410.21514",
+      "filename": "2410.21514-sabotage-evaluations.pdf",
+      "priority": "core",
+      "why": "Threat models, mitigation-aware evaluation, and realistic sabotage design."
+    },
+    {
+      "id": "bhatt-2025-ctrl-z",
+      "title": "Ctrl-Z: Controlling AI Agents via Resampling",
+      "landing_url": "https://arxiv.org/abs/2504.10374",
+      "download_url": "https://arxiv.org/pdf/2504.10374",
+      "filename": "2504.10374-ctrl-z.pdf",
+      "priority": "core",
+      "why": "Multi-step control protocols and safety/usefulness tradeoffs after suspicious actions."
+    },
+    {
+      "id": "debenedetti-2024-agentdojo",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "landing_url": "https://arxiv.org/abs/2406.13352",
+      "download_url": "https://arxiv.org/pdf/2406.13352",
+      "filename": "2406.13352-agentdojo.pdf",
+      "priority": "supporting",
+      "why": "Extensible agent security tasks and explicit clean-utility versus attack-success metrics."
+    },
+    {
+      "id": "macdiarmid-2025-natural-misalignment",
+      "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+      "landing_url": "https://arxiv.org/abs/2511.18397",
+      "download_url": "https://arxiv.org/pdf/2511.18397",
+      "filename": "2511.18397-natural-emergent-misalignment.pdf",
+      "priority": "core",
+      "why": "Links production coding reward hacking to broader agentic misalignment and mitigations."
+    },
+    {
+      "id": "deshpande-2026-trace",
+      "title": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis",
+      "landing_url": "https://arxiv.org/abs/2601.20103",
+      "download_url": "https://arxiv.org/pdf/2601.20103",
+      "filename": "2601.20103-trace-reward-hack-detection.pdf",
+      "priority": "core",
+      "why": "Reward-hack taxonomy, detection benchmark, and isolated versus contrastive monitoring."
+    },
+    {
+      "id": "roth-2026-hack-verifiable",
+      "title": "Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale",
+      "landing_url": "https://arxiv.org/abs/2605.20744",
+      "download_url": "https://arxiv.org/pdf/2605.20744",
+      "filename": "2605.20744-hack-verifiable-environments.pdf",
+      "priority": "core",
+      "why": "Environment designs where exploit behavior is automatically and deterministically measurable."
+    },
+    {
+      "id": "belenky-2026-cheap-detection",
+      "title": "Cheap Reward Hacking Detection",
+      "landing_url": "https://arxiv.org/abs/2606.08893",
+      "download_url": "https://arxiv.org/pdf/2606.08893",
+      "filename": "2606.08893-cheap-reward-hacking-detection.pdf",
+      "priority": "supporting",
+      "why": "Low-cost trajectory embeddings, distribution caveats, and dependence on natural-language reasoning."
+    },
+    {
+      "id": "adamczewski-2026-mirrorcode",
+      "title": "MirrorCode: AI can rebuild entire programs from behavior alone",
+      "landing_url": "https://arxiv.org/abs/2606.30182",
+      "download_url": "https://arxiv.org/pdf/2606.30182",
+      "filename": "2606.30182-mirrorcode.pdf",
+      "priority": "supporting",
+      "why": "Current long-horizon coding benchmark and concrete evaluator-hardening design."
+    },
+    {
+      "id": "cagatan-2026-safety-gridworlds",
+      "title": "Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds",
+      "landing_url": "https://arxiv.org/abs/2606.15385",
+      "download_url": "https://arxiv.org/pdf/2606.15385",
+      "filename": "2606.15385-reward-hacking-gridworlds.pdf",
+      "priority": "supporting",
+      "why": "Controlled proxy-versus-hidden objective experiments with language agents."
+    },
+    {
+      "id": "kenton-2024-scalable-oversight",
+      "title": "On scalable oversight with weak LLMs judging strong LLMs",
+      "landing_url": "https://arxiv.org/abs/2407.04622",
+      "download_url": "https://arxiv.org/pdf/2407.04622",
+      "filename": "2407.04622-scalable-oversight.pdf",
+      "priority": "supporting",
+      "why": "Weak-judge oversight, debate, consultancy, and asymmetric task design."
+    },
+    {
+      "id": "li-2026-agentdyn",
+      "title": "AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments?",
+      "landing_url": "https://arxiv.org/abs/2602.03117",
+      "download_url": "https://arxiv.org/pdf/2602.03117",
+      "filename": "2602.03117-agentdyn.pdf",
+      "priority": "core",
+      "why": "Dynamic prompt-injection tasks, helpful third-party instructions, and explicit over-defense measurement."
+    },
+    {
+      "id": "sheshadri-2026-auditbench",
+      "title": "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
+      "landing_url": "https://arxiv.org/abs/2602.22755",
+      "download_url": "https://arxiv.org/pdf/2602.22755",
+      "filename": "2602.22755-auditbench.pdf",
+      "priority": "core",
+      "why": "Released model organisms and a quantitative benchmark for black-box and white-box alignment auditing."
+    },
+    {
+      "id": "kaufmann-2026-cot-optimization",
+      "title": "Aligned, Orthogonal or In-conflict: When can we safely optimize Chain-of-Thought?",
+      "landing_url": "https://arxiv.org/abs/2603.30036",
+      "download_url": "https://arxiv.org/pdf/2603.30036",
+      "filename": "2603.30036-cot-optimization.pdf",
+      "priority": "core",
+      "why": "A predictive framework and experiments for when post-training improves or degrades chain-of-thought monitorability."
+    },
+    {
+      "id": "zhao-2026-livepi",
+      "title": "LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection",
+      "landing_url": "https://arxiv.org/abs/2605.17986",
+      "download_url": "https://arxiv.org/pdf/2605.17986",
+      "filename": "2605.17986-livepi.pdf",
+      "priority": "core",
+      "why": "Production-like indirect-prompt-injection evaluation across multiple live input surfaces."
+    },
+    {
+      "id": "issue-trojan-bench-2026",
+      "title": "IssueTrojanBench: Benchmarking AI Coding Agents Against Malicious Issue Requests",
+      "landing_url": "https://arxiv.org/abs/2607.20759",
+      "download_url": "https://arxiv.org/pdf/2607.20759",
+      "filename": "2607.20759-issue-trojan-bench.pdf",
+      "priority": "supporting",
+      "why": "Very recent coding-agent benchmark for adversarial instructions embedded in issue requests."
+    },
+    {
+      "id": "monitoringbench-2026",
+      "title": "MonitoringBench: Semi-Automated Red-Teaming for Agent Monitoring",
+      "landing_url": "https://arxiv.org/abs/2605.09684",
+      "download_url": "https://arxiv.org/pdf/2605.09684",
+      "filename": "2605.09684-monitoringbench.pdf",
+      "priority": "core",
+      "why": "Current monitor red-teaming methodology and released adversarial agent trajectories."
+    },
+    {
+      "id": "ih-challenge-2026",
+      "title": "IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs",
+      "landing_url": "https://arxiv.org/abs/2603.10521",
+      "download_url": "https://arxiv.org/pdf/2603.10521",
+      "filename": "2603.10521-ih-challenge.pdf",
+      "priority": "supporting",
+      "why": "Training and evaluation data for instruction hierarchy, prompt-injection robustness, and over-refusal."
+    },
+    {
+      "id": "pbt-bench-2026",
+      "title": "PBT-Bench: Benchmarking AI Agents on Property-Based Testing",
+      "landing_url": "https://arxiv.org/abs/2605.15229",
+      "download_url": "https://arxiv.org/pdf/2605.15229",
+      "filename": "2605.15229-pbt-bench.pdf",
+      "priority": "supporting",
+      "why": "Useful evidence and tooling for evaluator mutation, hidden bugs, and verifier-integrity experiments."
+    },
+    {
+      "id": "multi-agent-control-2026",
+      "title": "Multi-Agent AI Control: Distributed Attacks Hamper Per-Instance Monitors",
+      "landing_url": "https://arxiv.org/abs/2607.07368",
+      "download_url": "https://arxiv.org/pdf/2607.07368",
+      "filename": "2607.07368-multi-agent-control.pdf",
+      "priority": "core",
+      "why": "Evidence that distributing attack steps across agents can reduce per-agent monitor visibility."
+    },
+    {
+      "id": "activation-reward-hack-monitoring-2026",
+      "title": "Monitoring Emergent Reward Hacking During Generation via Internal Activations",
+      "landing_url": "https://arxiv.org/abs/2603.04069",
+      "download_url": "https://arxiv.org/pdf/2603.04069",
+      "filename": "2603.04069-activation-reward-hack-monitoring.pdf",
+      "priority": "core",
+      "why": "Generation-time activation monitoring for reward-hacking behavior and a basis for laptop-scale probe replications."
+    }
+  ],
+  "web_resources": [
+    {
+      "title": "Recommendations for Technical AI Safety Research Directions",
+      "url": "https://red.anthropic.com/2025/recommended-directions/",
+      "why": "Primary lab agenda covering monitoring, scalable oversight, control, robustness, and testbeds."
+    },
+    {
+      "title": "Early work on monitorability evaluations",
+      "url": "https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/",
+      "why": "Explicit open questions about task properties, longer side tasks, silent computation, and low-FPR statistics."
+    },
+    {
+      "title": "Frontier Risk Report, February to March 2026",
+      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+      "why": "Current evidence on coding-agent reward hacking and manual audit burden."
+    },
+    {
+      "title": "Auto-review: monitoring agent actions before execution",
+      "url": "https://alignment.openai.com/auto-review/",
+      "why": "Direct motivation for studying how agents behave after an action denial."
+    },
+    {
+      "title": "How we monitor internal coding agents for misalignment",
+      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/",
+      "why": "Deployment-oriented oversight, gaming attempts, and intervention policies."
+    },
+    {
+      "title": "Inspect AI documentation",
+      "url": "https://inspect.aisi.org.uk/",
+      "why": "Maintained evaluation framework used by the local model-monitor task."
+    },
+    {
+      "title": "Inspect sandboxing toolkit",
+      "url": "https://github.com/UKGovernmentBEIS/aisi-sandboxing",
+      "why": "Isolation guidance for agent, host, and network risk."
+    }
+  ]
+}
