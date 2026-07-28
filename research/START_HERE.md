@@ -93,6 +93,9 @@ The synthetic report only proves that the plumbing works. The first credible art
 - [`README.md`](README.md): field-guide index and hardware tiers
 - [`experiments/engineering.md`](experiments/engineering.md): engineering-heavy cards
 - [`experiments/theory.md`](experiments/theory.md): theory-heavy cards
+- [`ideas.md`](ideas.md): independent backlog of 57 funding-shaped research directions
+- [`external_signal_scan.md`](external_signal_scan.md): separate literature, community, and funder
+  comparison that promotes, narrows, merges, or deprioritizes those ideas
 - [`../resources/source_index.md`](../resources/source_index.md): annotated source index
 - [`../resources/github_ecosystem.md`](../resources/github_ecosystem.md): projects to reuse
 - [`future_directions.md`](future_directions.md): forecasts, separated from current evidence

@@ -107,6 +107,8 @@ experiment:
 ### Cross-cutting resources
 
 - [Experiment handoff template](experiments/TEMPLATE.md)
+- [Independent research-idea backlog](ideas.md)
+- [External signal scan and revised priorities](external_signal_scan.md)
 - [Future-direction forecasts](future_directions.md)
 - [Open-source ecosystem](../resources/github_ecosystem.md)
 - [Grouped source index](../resources/source_index.md)

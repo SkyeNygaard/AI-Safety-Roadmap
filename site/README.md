@@ -20,6 +20,8 @@ Edit the Markdown source, not the generated JSON or React components:
 
 - landscape and scope: `research/README.md` and `research/landscape/*.md`
 - experiment cards: `research/experiments/{engineering,theory}.md`
+- independent idea backlog: `research/ideas.md`
+- outside-view comparison: `research/external_signal_scan.md`
 - mutable funding status: `research/funding.md`
 - forecasts: `research/future_directions.md`
 - evidence library: `resources/source_index.md`
